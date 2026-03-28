@@ -1,0 +1,99 @@
+TUSHAR'S AGENT - FILES MANIFEST
+══════════════════════════════════════════════════════════════════
+
+📦 ROOT FOLDER: /root/tusharsagent/
+│
+├── 📄 README.txt (13 KB)
+│   └── Quick start guide - BEGIN HERE!
+│
+├── 📄 TUSHARSAGENT_README.md (20 KB)
+│   └── Complete documentation with examples
+│
+├── 🔧 setup-termux.sh (37 KB)
+│   └── Main installation script - RUN THIS FIRST!
+│
+├── 🔧 install.sh
+│   └── Copy of setup script (same as above)
+│
+├── 🚀 run.sh (4.3 KB)
+│   └── Quick test runner - use after setup
+│
+└── 📋 FILES.txt
+    └── This manifest file
+
+══════════════════════════════════════════════════════════════════
+
+📱 AFTER SETUP, THESE FILES WILL BE CREATED IN TERMUX:
+
+📁 /data/data/com.termux/files/home/
+│
+├── hexstrike-ai/                    (GitHub repo - auto-cloned)
+│   ├── hexstrike_server.py         (Main MCP server)
+│   ├── hexstrike-env/              (Python virtualenv)
+│   ├── requirements.txt
+│   └── ...
+│
+├── hexstrike-wrapper.py            (Auto-created by setup)
+├── quick-scan.sh                   (Auto-created by setup)
+├── batch-scan.py                   (Auto-created by setup)
+└── .tusharsagent/                  (Config folder)
+    ├── reports/                    (Your HTML/JSON reports)
+    ├── server.log                  (Server logs)
+    └── server.pid                  (Process ID)
+
+📁 /data/data/com.termux/files/usr/bin/
+│
+└── tushar-agent                    (System-wide launcher)
+
+══════════════════════════════════════════════════════════════════
+
+🚀 QUICK START (COPY-PASTE):
+
+# In Termux:
+cd ~/Download/tusharsagent
+bash setup-termux.sh
+
+# After 5-10 minutes:
+tushar-agent start
+tushar-agent scan example.com --wait
+tushar-agent list
+tushar-agent report <id> html
+
+══════════════════════════════════════════════════════════════════
+
+✅ WHAT YOU GET:
+
+• 12+ Autonomous AI Agents
+• 150+ Security Tools
+• Beautiful HTML Reports
+• Real-time Monitoring
+• REST API
+• All Free & Open Source
+
+══════════════════════════════════════════════════════════════════
+
+📖 DOCUMENTATION ORDER:
+
+1. README.txt ← START HERE (this file)
+2. TUSHARSAGENT_README.md ← Full detailed guide
+3. Run: tushar-agent (interactive help)
+4. GitHub: https://github.com/0x4m4/hexstrike-ai
+
+══════════════════════════════════════════════════════════════════
+
+⚠️  REMEMBER:
+
+• Only scan targets you own or have permission for
+• Legal hacking only!
+• Practice on CTFs first: HTB, THM, PortSwigger
+• Read reports carefully, verify manually
+
+══════════════════════════════════════════════════════════════════
+
+For: Tushar 🤖
+Setup by Claude (Anthropic)
+Date: 2025-03-28
+License: MIT (HexStrike)
+Version: 6.0
+
+══════════════════════════════════════════════════════════════════
